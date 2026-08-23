@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f9fa;
+}
+
+.auth-container {
+  min-height: calc(100vh - 56px);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px 15px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 15px;
+}
+
+.form-control {
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.btn {
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.navbar-brand {
+  letter-spacing: 0.5px;
+}
+
+.card {
+  border-radius: 15px;
+}
